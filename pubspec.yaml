@@ -1,0 +1,50 @@
+name: all_concepts_practice
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.11.5
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+  intl: ^0.20.2
+  flutter_riverpod: ^3.3.1
+  hive: ^2.2.3
+  injectable: ^3.0.0
+  easy_localization: ^3.0.8
+  freezed_annotation: ^3.1.0
+  json_annotation: ^4.11.0
+  get_it: ^9.2.1
+  dio: ^5.9.2
+  hive_flutter: ^1.1.0
+  cached_network_image: ^3.4.1
+  flutter_svg: ^2.2.4
+  responsive_builder: ^0.7.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^6.0.0
+  freezed: ^3.2.5
+  build_runner: ^2.14.1
+  json_serializable: ^6.13.1
+  injectable_generator: ^3.0.2
+  flutter_gen_runner: ^5.14.1
+
+flutter_gen:
+  output: lib/ui/utils/theme
+  integrations:
+    flutter_svg: true
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/translations/
+    - assets/svgs/
